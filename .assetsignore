@@ -1,0 +1,13 @@
+.git
+.github
+.assetsignore
+.gitignore
+.env
+.env.*
+README.md
+node_modules
+package.json
+package-lock.json
+supabase
+tests
+wrangler.toml
